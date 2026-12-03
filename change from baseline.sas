@@ -39,9 +39,9 @@ if first.test then
 baseline = .;
 
 **** DETERMINE BASELINE OR CALCULATE CHANGES.;
-if visit = 0 then
+if week = 0 then
 baseline = value;
-else if visit > 0 then
+else if week > 0 then
 do;
 change = value - baseline;
 pct_chg = ((value - baseline) /baseline )*100;
